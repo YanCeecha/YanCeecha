@@ -13,28 +13,27 @@
 
 ### 项目 · Projects
 
-> 注：以下项目均为私有仓库，仅本人可见
+> 注：标注「私有」的仓库仅本人可见
 
 **鸿蒙生态**
 - **KTM Studio 鸿蒙版**（私有）— 鸿蒙原生 AI 影像助手 · 已提交应用市场审核
+- **PetHelper-Cangjie**（私有）— 100% 仓颉实现的鸿蒙宠物管理应用
 - **ArkTSUp**（私有）— ArkTS 提效 CLI 工具集
-- **harmonyos-ai-app**（私有）— 鸿蒙端侧 AI 应用
-- **HarmonyOS-C4**（私有）— 仓颉语言项目
+- **huiji 慧记**（私有）— uni-app-x + uniCloud 跨端 AI 学习应用
 
 **AI 与 Agent**
 - **AI 安全卫士**（私有）— 深信服 XDR 智能告警研判与响应 Agent（挑战杯揭榜挂帅）
 - **BIMTeacher**（私有）— BIM AI 教师 Agent
-- **BailianFlow**（私有）— 多模态 RAG 智能助手
-- **local-llm-platform**（私有）— 本地大模型共享平台
+- [**BailianStudio**](https://github.com/YangZiCong2503416920/BailianStudio)（公开）— 多模态 AI 智能助手 · 百炼 + Streamlit
 
 **Web 与后端**
+- [**resumehub-ssm-vue3**](https://github.com/YangZiCong2503416920/resumehub-ssm-vue3)（公开）— ResumeHub 简历管理 + 用户后台 · SSM + Vue3
 - **AIPhotoStore**（私有）— AI 证件照换装系统
 - **Cleaner**（私有）— 后端微服务系统
-- **obsidian-resumehub**（私有）— 用户管理系统 + ResumeHub
-- [**Todo**](https://github.com/YangZiCong2503416920/Todo)（公开）— 番茄钟悬浮小组件
+- [**TodoWidget**](https://github.com/YangZiCong2503416920/TodoWidget)（公开）— Windows 11 玻璃态待办悬浮小组件 · C# / WinUI 3
 
 **更多公开仓库**
-[Tab](https://github.com/YangZiCong2503416920/Tab) · [Code-learning](https://github.com/YangZiCong2503416920/Code-learning) · [ClubsUnion](https://github.com/YangZiCong2503416920/GuangDongConstructionPolytechnic_ClubsUnion) · [HTML_FinalAssignment](https://github.com/YangZiCong2503416920/HTML_FinalAssignment)
+[StartTab](https://github.com/YangZiCong2503416920/StartTab) · [ClubsUnion](https://github.com/YangZiCong2503416920/GuangDongConstructionPolytechnic_ClubsUnion)
 
 ---
 
