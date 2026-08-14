@@ -5,29 +5,30 @@
 <br>
 <br>
 
-<img src="https://img.shields.io/badge/HarmonyOS_NEXT-000000?style=for-the-badge&logo=huawei&logoColor=red&labelColor=101010" />
-<img src="https://img.shields.io/badge/ArkTS-58A6FF?style=for-the-badge&labelColor=101010" />
-<img src="https://img.shields.io/badge/仓颉_Cangjie-6A5AF9?style=for-the-badge&labelColor=101010" />
-<img src="https://img.shields.io/badge/Edge_AI-58A6FF?style=for-the-badge&logo=openai&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/AI_Agent-00C853?style=for-the-badge&labelColor=101010" />
+<img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=huawei&logoColor=white" alt="HarmonyOS NEXT" />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2228%22%20height%3D%2228%22%20viewBox%3D%220%200%2028%2028%22%3E%3Crect%20width%3D%2228%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%2358A6FF%22%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2219.5%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E" alt="ArkTS" width="28" height="28" />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2228%22%20height%3D%2228%22%20viewBox%3D%220%200%2028%2028%22%3E%3Crect%20width%3D%2228%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%236A5AF9%22%2F%3E%3Ctext%20x%3D%2214%22%20y%3D%2219.5%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-size%3D%2214%22%20font-weight%3D%22700%22%20fill%3D%22%23fff%22%20text-anchor%3D%22middle%22%3E%E4%BB%93%3C%2Ftext%3E%3C%2Fsvg%3E" alt="仓颉 Cangjie" width="28" height="28" />
+<img src="https://img.shields.io/badge/-58A6FF?style=for-the-badge&logo=openai&logoColor=white" alt="Edge AI" />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2228%22%20height%3D%2228%22%20viewBox%3D%220%200%2028%2028%22%3E%3Crect%20width%3D%2228%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%2300C853%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%226.5%22%20r%3D%221.8%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%2213%22%20y%3D%227.5%22%20width%3D%222%22%20height%3D%223%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%2211%22%20width%3D%2210%22%20height%3D%229%22%20rx%3D%222.5%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2215.5%22%20r%3D%221.3%22%20fill%3D%22%2300C853%22%2F%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2215.5%22%20r%3D%221.3%22%20fill%3D%22%2300C853%22%2F%3E%3C%2Fsvg%3E" alt="AI Agent" width="28" height="28" />
 <br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/Vue3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=101010" />
+<img src="https://img.shields.io/badge/-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue3" />
+<img src="https://img.shields.io/badge/-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <br>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/RAG-FF6B6B?style=for-the-badge&labelColor=101010" />
-<img src="https://img.shields.io/badge/百炼-FF6A00?style=for-the-badge&labelColor=101010" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=101010" />
-<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white&labelColor=101010" />
+<img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2228%22%20height%3D%2228%22%20viewBox%3D%220%200%2028%2028%22%3E%3Crect%20width%3D%2228%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%23FF6B6B%22%2F%3E%3Cellipse%20cx%3D%2214%22%20cy%3D%229.5%22%20rx%3D%226%22%20ry%3D%222.6%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M8%209.5v9c0%201.5%202.7%202.6%206%202.6s6-1.1%206-2.6v-9%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.8%22%2F%3E%3Cpath%20d%3D%22M8%2014c0%201.5%202.7%202.6%206%202.6s6-1.1%206-2.6%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.8%22%2F%3E%3C%2Fsvg%3E" alt="RAG" width="28" height="28" />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2228%22%20height%3D%2228%22%20viewBox%3D%220%200%2028%2028%22%3E%3Crect%20width%3D%2228%22%20height%3D%2228%22%20rx%3D%226%22%20fill%3D%22%23FF6A00%22%2F%3E%3Cpath%20d%3D%22M14%205.5c1.3%202.3-.5%204-.5%205.8%200%201.1.9%202%202%202s2-.9%202-2c0-.9-.5-1.6-1.1-2.3.7%201.3%201.1%202.1%201.1%202.8%200%201.9-1.6%203.5-3.5%203.5s-3.5-1.6-3.5-3.5c0-2.3%201.9-3.7%203.5-6.3z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E" alt="百炼 Bailian" width="28" height="28" />
+<img src="https://img.shields.io/badge/-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
 
 </div>
 
 ---
 
-<table><tr><td>
+<div style="display:flex; gap:32px; align-items:flex-start;">
+<div>
 
 ### About
 
@@ -36,7 +37,8 @@
 > ArkTS / 仓颉 / Python / TypeScript / Java
 > aka 柚子茶 / YanCeeCha
 
-</td><td width="400">
+</div>
+<div>
 
 ```text
   鸿蒙 NEXT ═════════ 进行中
@@ -45,7 +47,8 @@
   Web 全栈 ══════════ 持续输出
 ```
 
-</td></tr></table>
+</div>
+</div>
 
 ---
 
