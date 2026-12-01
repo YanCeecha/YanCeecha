@@ -13,7 +13,7 @@
 
 <br>
 
-**aka 柚子茶 · HarmonyOS 生态 / 端侧 AI **
+**aka 柚子茶 · HarmonyOS 生态 / 端侧 AI**
 
 </div>
 
