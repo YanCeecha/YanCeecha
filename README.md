@@ -5,7 +5,7 @@
 <br>
 <br>
 
-<img src="https://github-profile-trophy-seven.vercel.app/?username=YangZiCong2503416920&theme=tokyonight&no-frame=true&column=4&row=1&margin-w=8&margin-h=8" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy-seven.vercel.app/?username=YanCeecha&theme=tokyonight&no-frame=true&column=4&row=1&margin-w=8&margin-h=8" alt="GitHub Trophies" />
 
 </div>
 
@@ -24,16 +24,16 @@
 **AI 与 Agent**
 - **AI 安全卫士**（私有）— 深信服 XDR 智能告警研判与响应 Agent（挑战杯揭榜挂帅）
 - **BIMTeacher**（私有）— BIM AI 教师 Agent
-- [**BailianStudio**](https://github.com/YangZiCong2503416920/BailianStudio)（公开）— 多模态 AI 智能助手 · 百炼 + Streamlit
+- [**BailianStudio**](https://github.com/YanCeecha/BailianStudio)（公开）— 多模态 AI 智能助手 · 百炼 + Streamlit
 
 **Web 与后端**
-- [**resumehub-ssm-vue3**](https://github.com/YangZiCong2503416920/resumehub-ssm-vue3)（公开）— ResumeHub 简历管理 + 用户后台 · SSM + Vue3
+- [**resumehub-ssm-vue3**](https://github.com/YanCeecha/resumehub-ssm-vue3)（公开）— ResumeHub 简历管理 + 用户后台 · SSM + Vue3
 - **AIPhotoStore**（私有）— AI 证件照换装系统
 - **Cleaner**（私有）— 后端微服务系统
-- [**TodoWidget**](https://github.com/YangZiCong2503416920/TodoWidget)（公开）— Windows 11 玻璃态待办悬浮小组件 · C# / WinUI 3
+- [**TodoWidget**](https://github.com/YanCeecha/TodoWidget)（公开）— Windows 11 玻璃态待办悬浮小组件 · C# / WinUI 3
 
 **更多公开仓库**
-[StartTab](https://github.com/YangZiCong2503416920/StartTab) · [ClubsUnion](https://github.com/YangZiCong2503416920/GuangDongConstructionPolytechnic_ClubsUnion)
+[StartTab](https://github.com/YanCeecha/StartTab) · [ClubsUnion](https://github.com/YanCeecha/GuangDongConstructionPolytechnic_ClubsUnion)
 
 ---
 
@@ -78,8 +78,8 @@
 ### Stats
 
 <table><tr>
-<td width="50%"><img src="https://github-readme-stats-rho-vert.vercel.app/api?username=YangZiCong2503416920&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&ring_color=58A6FF" width="100%" /></td>
-<td width="50%"><img src="https://github-readme-stats-rho-vert.vercel.app/api/top-langs/?username=YangZiCong2503416920&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="100%" /></td>
+<td width="50%"><img src="https://github-readme-stats-rho-vert.vercel.app/api?username=YanCeecha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&ring_color=58A6FF" width="100%" /></td>
+<td width="50%"><img src="https://github-readme-stats-rho-vert.vercel.app/api/top-langs/?username=YanCeecha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="100%" /></td>
 </tr></table>
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="600" />
